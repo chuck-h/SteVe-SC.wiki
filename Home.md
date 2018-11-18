@@ -1,11 +1,13 @@
-# SteVe-smartcharge wiki
+# SteVe-SC (SmartCharge) wiki
 
-This fork of [SteVe](https://github.com/RWTH-i5-IDSG/steve) supports development of OCPP smart charging use cases.
+This project consists of
+1.  a fork of [SteVe](https://github.com/RWTH-i5-IDSG/steve), which implements communications and management for OCPP EV charge stations, and
+1.  a LoadManager module, which supervises a group of charge stations sharing a constrained electrical feed; LoadManager dynamically limits the charge rate on the connected vehicles so that the electrical circuits are not overloaded.
 
 The initial focus is on local smart charging intended for "load management" under OCPP1.6J. A conceptual example of this topology is given in the OCPP1.6 specification section 3.13:
 ![](https://github.com/chuck-h/steve/blob/smartcharge/devdocs/fig9.png)
 
-In this initial use case SteVe will be a component of the Local Controller. 
+In this use case SteVe is a component of the Local Controller. 
 
 ![](https://github.com/chuck-h/steve/blob/smartcharge/devdocs/LoadManagedSteve.png)
 
